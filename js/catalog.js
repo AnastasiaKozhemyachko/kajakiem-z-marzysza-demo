@@ -13,6 +13,6 @@ const catalogFaq=[{question:"Co zabra\u0107 na sp\u0142yw?",answer:"Wygodny str\
         </a>
       </li>`).join(""));const t=document.querySelector("[data-catalog-pricing]");t&&(t.innerHTML=kayakPricingCards());const o=document.querySelector("[data-catalog-faq]");o&&(o.innerHTML=catalogFaq.map(a=>`
       <details class="collapse collapse-plus border-b border-base-300 rounded-none">
-        <summary class="collapse-title min-h-0 py-3 font-medium">${a.question}</summary>
-        <div class="collapse-content text-secondary"><p>${a.answer}</p></div>
+        <summary class="collapse-title min-h-11 py-3 text-sm font-medium">${a.question}</summary>
+        <div class="collapse-content text-secondary text-sm"><p>${a.answer}</p></div>
       </details>`).join(""))})();
