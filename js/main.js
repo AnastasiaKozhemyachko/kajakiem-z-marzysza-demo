@@ -53,6 +53,7 @@ const $=e=>document.querySelector(e),render=(e,t,r)=>{document.querySelectorAll(
     <div class="dest-card-body">
       <h3 class="text-primary font-serif text-xl leading-snug font-semibold">${e.name}</h3>
       <p class="text-secondary text-sm">${e.summary}</p>
+      ${e.price?`<p class="text-primary font-serif text-lg font-semibold">${e.price}</p>`:""}
       <span class="btn btn-primary btn-sm mt-auto self-start rounded-full" aria-hidden="true">Zobacz szczeg\xF3\u0142y ${svg(icon.arrow,"size-3.5")}</span>
     </div>
     </a>
