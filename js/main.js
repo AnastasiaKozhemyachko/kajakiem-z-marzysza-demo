@@ -4,7 +4,7 @@ const $=e=>document.querySelector(e),render=(e,t,r)=>{document.querySelectorAll(
         <div>
           <p class="text-primary font-serif text-lg font-semibold">Kajakiem do Sauny</p>
           <p class="mt-2 text-sm text-base-content/80">Sp\u0142ywy kajakowe, sauna i noclegi w Marzyszu.</p>
-          <p class="mt-1 text-sm text-base-content/80">Marzysz Drugi 35</p>
+          <p class="mt-1 text-sm text-base-content/80">Marzysz Drugi 35, 26-021 Daleszyce</p>
           ${contact.facebookUrl?`<a href="${contact.facebookUrl}" target="_blank" rel="noopener noreferrer" class="mt-2 inline-block text-sm text-primary underline underline-offset-4 hover:no-underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">Facebook<span class="sr-only"> (otwiera si\u0119 w nowej karcie)</span></a>`:""}
         </div>
         <nav aria-label="Nawigacja w stopce">
@@ -106,7 +106,7 @@ const $=e=>document.querySelector(e),render=(e,t,r)=>{document.querySelectorAll(
       </ul>
     </section>
   </div>
-`,initGallery(houseRoot.querySelector("[data-house-gallery]"),h.photos)}const contactRoot=$("[data-contact]");if(contactRoot){const e='<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>',t='<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',r='<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/>',a='<path d="m3 11 18-8-8 18-2-8-8-2Z"/>',d='<path d="M7 17 17 7M8 7h9v9"/>',u='<path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21Z" fill="currentColor" stroke="none"/>',p="(otwiera si\u0119 w nowej karcie)",i=contact.address.lines[0],m=Object.entries(locations).map(([l,o])=>{const y=contact.phones[o.phone];return`
+`,initGallery(houseRoot.querySelector("[data-house-gallery]"),h.photos)}const contactRoot=$("[data-contact]");if(contactRoot){const e='<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>',t='<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',r='<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/>',a='<path d="m3 11 18-8-8 18-2-8-8-2Z"/>',d='<path d="M7 17 17 7M8 7h9v9"/>',u='<path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21Z" fill="currentColor" stroke="none"/>',p="(otwiera si\u0119 w nowej karcie)",i=contact.address.lines.join(", "),m=Object.entries(locations).map(([l,o])=>{const y=contact.phones[o.phone];return`
     <article class="surface grid overflow-hidden sm:grid-cols-[2fr_3fr] lg:grid-cols-[38fr_62fr]" aria-labelledby="svc-${l}">
       <div class="relative h-33 sm:h-auto sm:min-h-60 lg:min-h-56">
         <img src="${o.image.src}" width="${o.image.width}" height="${o.image.height}" alt="${o.image.alt}" loading="lazy" decoding="async" class="absolute inset-0 size-full object-cover object-(position:--pos-sm) sm:object-(position:--pos)" style="--pos:${o.image.position};--pos-sm:${o.image.positionSm??o.image.position}">
